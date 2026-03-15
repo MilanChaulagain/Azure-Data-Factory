@@ -1,0 +1,5 @@
+order_id,order_date,customer_id,product,quantity,price,country
+1,2026-01-12,1004,Laptop,2,1200,Nepal
+2,2026-02-03,1012,Phone,1,800,India
+3,2026-01-25,1033,Monitor,3,450,USA
+4,2026-02-10,1041,Tablet,2,600,UK
